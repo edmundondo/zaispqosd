@@ -7,6 +7,25 @@ follows [Semantic Versioning](https://semver.org/) (MAJOR.MINOR.PATCH).
 The version number shown here matches the `<meta name="app-version">` tag in
 `index.html` and the `v{version}` badge in the page's footer.
 
+## [1.5.0] — 2026-10-07
+
+### Changed
+- Header line no longer reads like a regulator endorsement: "ZICTA · … Telecoms" is now
+  "Independent tracker · ZICTA-licensed providers". Lite pages regenerated with the same line.
+- Header data note says "provider figures from …" instead of "last synced from …" (the figures are
+  sourced references, not a live feed).
+- Header data note now also cites ZICTA's 2025 market report (26.2M mobile subscriptions, +13.1%;
+  14.7M internet subscriptions, +10.1%). Per-provider notes still cite the 2024 report.
+- New footer line and page description: independent project, not affiliated with or endorsed by
+  ZICTA or any provider listed.
+
+### Fixed
+- Visitors (and link previews / search engines) could see the developer message "Local demo mode —
+  connect a free Supabase backend … (see README.md)" before the page's script ran, or whenever the
+  backend library failed to load. The page now starts on "Connecting to shared backend…", and the
+  no-backend fallback uses each language's existing "Couldn't reach the shared backend — showing
+  locally cached data only" text.
+
 ## [1.4.2] — 2026-09-23
 
 ### Added
